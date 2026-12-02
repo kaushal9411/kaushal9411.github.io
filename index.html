@@ -154,6 +154,65 @@ html[data-theme="light"] .job:before{background:#fff}
 
 .screen{color:#e8eefc}.screen small{color:#97a6c4}
 .term .bar span{color:#94a3b8}.term pre{color:#cdd8f2}
+
+/* ---------- responsive ---------- */
+img{max-width:100%}
+@media(max-width:1024px){
+  .wrap{padding:0 20px}
+  .hero{gap:30px}
+  section{padding:64px 0}
+}
+@media(max-width:860px){
+  header{min-height:auto;padding:100px 0 40px}
+  .term{transform:none;max-width:560px}
+  .term:hover{transform:none}
+  .feature{padding:26px}
+  .phone{margin-top:6px}
+}
+@media(max-width:640px){
+  nav{max-width:calc(100vw - 20px);top:10px;padding:4px;overflow-x:auto;scrollbar-width:none;gap:0}
+  nav::-webkit-scrollbar{display:none}
+  nav a{padding:7px 11px;font-size:.8rem;white-space:nowrap}
+  #tt{padding:6px 10px}
+  .wrap{padding:0 16px}
+  header{padding:84px 0 30px}
+  h1{font-size:2.1rem}
+  .typed{font-size:1rem}
+  .lead{font-size:.96rem}
+  .btns{gap:8px}
+  .btn{padding:10px 16px;font-size:.92rem}
+  .hero .btns .btn{flex:1 1 calc(50% - 8px);text-align:center}
+  .term pre{font-size:.72rem;padding:14px}
+  .stats{grid-template-columns:1fr 1fr;gap:12px}
+  .stat{padding:16px 10px}
+  .stat .num{font-size:2rem}
+  .stat .lbl{font-size:.8rem}
+  section{padding:48px 0}
+  h2{font-size:1.7rem}
+  .sub{margin-bottom:24px}
+  .skills,.projects{grid-template-columns:1fr}
+  .feature{padding:20px;gap:20px}
+  .feature h3{font-size:1.3rem}
+  .ptitle{gap:12px}
+  .plogo{width:52px;height:52px;border-radius:13px}
+  .feat{grid-template-columns:1fr}
+  .pg{grid-template-columns:1fr}
+  .phone{width:190px}
+  .card{padding:20px}
+  .timeline{padding-left:22px}
+  .job{padding:18px}
+  .job:before{left:-24px;width:14px;height:14px}
+  .timeline:before{left:5px}
+  .job h3{font-size:1rem}
+  .contact{padding:40px 16px}
+  .contact .btn{flex:1 1 100%;text-align:center;word-break:break-all}
+  footer{font-size:.78rem;padding:24px 12px 40px}
+}
+@media(max-width:380px){
+  h1{font-size:1.85rem}
+  .hero .btns .btn{flex:1 1 100%}
+}
+@media(hover:none){.card:hover{transform:none}.term{transform:none}}
 </style>
 </head>
 <body>
