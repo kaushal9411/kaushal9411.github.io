@@ -1,0 +1,371 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kaushal Singh Chauhan | Backend & Full-Stack Developer</title>
+<meta name="description" content="Backend and full-stack developer with 7+ years of experience in Laravel, Node.js, Nest.js, Angular, Vue.js and Flutter. Creator of FitCloud, a gym management SaaS. Noida / Delhi NCR, India.">
+<meta property="og:title"content="Kaushal Singh Chauhan | Backend & Full-Stack Developer">
+<meta property="og:description" content="500+ REST APIs, RBAC for 65 divisions, AI integrations, Flutter apps and the FitCloud gym SaaS.">
+<style>
+:root{--bg:#070b16;--glass:rgba(255,255,255,.045);--line:rgba(255,255,255,.1);--text:#e8eefc;--muted:#97a6c4;--c1:#22d3ee;--c2:#a78bfa;--c3:#f472b6;--ok:#34d399;--mono:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;background:var(--bg);color:var(--text);line-height:1.65;overflow-x:hidden}
+a{color:var(--c1);text-decoration:none}
+.grad{background:linear-gradient(90deg,var(--c1),var(--c2),var(--c3));-webkit-background-clip:text;background-clip:text;color:transparent}
+/* background */
+.aurora{position:fixed;inset:0;z-index:-2;overflow:hidden}
+.aurora i{position:absolute;border-radius:50%;filter:blur(90px);opacity:.45;animation:float 18s ease-in-out infinite}
+.aurora i:nth-child(1){width:520px;height:520px;background:#0ea5e9;top:-120px;left:-80px}
+.aurora i:nth-child(2){width:480px;height:480px;background:#8b5cf6;top:30%;right:-120px;animation-delay:-6s}
+.aurora i:nth-child(3){width:420px;height:420px;background:#ec4899;bottom:-120px;left:25%;animation-delay:-12s;opacity:.3}
+@keyframes float{50%{transform:translate(60px,40px) scale(1.12)}}
+.grid-bg{position:fixed;inset:0;z-index:-1;background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);background-size:56px 56px;opacity:.18;-webkit-mask-image:radial-gradient(circle at 50% 30%,#000,transparent 70%);mask-image:radial-gradient(circle at 50% 30%,#000,transparent 70%)}
+#glow{position:fixed;width:340px;height:340px;border-radius:50%;pointer-events:none;z-index:-1;background:radial-gradient(circle,rgba(34,211,238,.16),transparent 65%);transform:translate(-50%,-50%);left:50%;top:30%}
+.wrap{max-width:1040px;margin:0 auto;padding:0 22px}
+/* nav */
+nav{position:fixed;top:14px;left:50%;transform:translateX(-50%);z-index:20;display:flex;gap:4px;padding:6px;border-radius:40px;background:rgba(10,16,32,.7);backdrop-filter:blur(14px);border:1px solid var(--line)}
+nav a{color:var(--muted);padding:7px 16px;border-radius:30px;font-size:.9rem}
+nav a:hover,nav a.on{color:#fff;background:var(--glass)}
+@media(max-width:640px){nav a{padding:7px 10px;font-size:.8rem}}
+/* hero */
+header{min-height:100vh;display:flex;align-items:center;padding:110px 0 60px}
+.hero{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center}
+@media(max-width:860px){.hero{grid-template-columns:1fr}}
+.chip{display:inline-flex;align-items:center;gap:8px;font-family:var(--mono);font-size:.82rem;border:1px solid var(--line);background:var(--glass);padding:5px 14px;border-radius:30px;color:var(--muted)}
+.dot{width:8px;height:8px;border-radius:50%;background:var(--ok);box-shadow:0 0 0 0 rgba(52,211,153,.7);animation:pulse 2s infinite}
+@keyframes pulse{70%{box-shadow:0 0 0 10px rgba(52,211,153,0)}100%{box-shadow:0 0 0 0 rgba(52,211,153,0)}}
+h1{font-size:clamp(2.4rem,6vw,4rem);line-height:1.08;margin:18px 0 10px;letter-spacing:-.02em}
+.typed{font-family:var(--mono);font-size:1.15rem;color:var(--c1);min-height:1.8em}
+.typed:after{content:"\258B";animation:blink 1s steps(1) infinite;margin-left:2px}
+@keyframes blink{50%{opacity:0}}
+.lead{color:var(--muted);max-width:560px;margin:14px 0 0}
+.btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+.btn{padding:12px 22px;border-radius:12px;border:1px solid var(--line);background:var(--glass);color:var(--text);font-weight:600;transition:.2s;display:inline-block}
+.btn:hover{transform:translateY(-2px);border-color:var(--c1);box-shadow:0 8px 30px rgba(34,211,238,.18)}
+.btn.primary{background:linear-gradient(90deg,var(--c1),var(--c2));color:#06101f;border-color:transparent}
+/* terminal */
+.term{border-radius:16px;background:rgba(8,12,24,.85);border:1px solid var(--line);box-shadow:0 30px 80px rgba(0,0,0,.5),0 0 60px rgba(139,92,246,.18);overflow:hidden;transform:perspective(1000px) rotateY(-6deg) rotateX(3deg);transition:transform .3s}
+.term:hover{transform:perspective(1000px) rotateY(0) rotateX(0)}
+.term .bar{display:flex;gap:7px;padding:12px 14px;background:rgba(255,255,255,.04);border-bottom:1px solid var(--line);align-items:center}
+.term .bar b{width:11px;height:11px;border-radius:50%}
+.term .bar span{margin-left:10px;font-family:var(--mono);font-size:.78rem;color:var(--muted)}
+.term pre{margin:0;padding:18px;font-family:var(--mono);font-size:.84rem;line-height:1.75;overflow:auto;color:#cdd8f2}
+.k{color:#c4b5fd}.s{color:#86efac}.n{color:#fda4af}.c{color:#64748b}.f{color:#67e8f9}
+/* sections */
+section{padding:80px 0}
+.eyebrow{font-family:var(--mono);color:var(--c1);font-size:.85rem;letter-spacing:.1em;text-transform:uppercase}
+h2{font-size:clamp(1.8rem,4vw,2.5rem);margin:6px 0 8px;letter-spacing:-.02em}
+.sub{color:var(--muted);margin:0 0 34px;max-width:560px}
+.glass{background:var(--glass);border:1px solid var(--line);border-radius:18px;backdrop-filter:blur(10px)}
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px;margin-top:-10px}
+.stat{padding:22px;text-align:center}
+.stat .num{font-size:2.6rem;font-weight:800;line-height:1}
+.stat .lbl{color:var(--muted);font-size:.9rem;margin-top:6px}
+/* skills */
+.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px}
+.skill{padding:22px;position:relative;overflow:hidden}
+.skill:before{content:"";position:absolute;left:0;top:0;height:3px;width:100%;background:linear-gradient(90deg,var(--c1),var(--c2),var(--c3))}
+.skill h3{margin:0 0 12px;font-size:1.02rem}
+.tag{display:inline-block;border:1px solid var(--line);border-radius:20px;padding:3px 12px;margin:3px 4px 3px 0;font-size:.8rem;color:var(--muted);background:rgba(255,255,255,.03);transition:.2s}
+.tag:hover{color:#fff;border-color:var(--c2);background:rgba(167,139,250,.12)}
+/* projects */
+.projects{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:18px}
+.card{padding:24px;position:relative;transition:transform .25s,border-color .25s;transform-style:preserve-3d}
+.card:hover{border-color:rgba(167,139,250,.6)}
+.card h3{margin:0 0 8px;font-size:1.1rem;padding-right:46px}
+.feature h3{padding-right:0}
+.card p{margin:0 0 12px;color:var(--muted);font-size:.94rem}
+.card .num{position:absolute;right:18px;top:12px;font-family:var(--mono);color:rgba(255,255,255,.08);font-size:2.4rem;font-weight:800}
+.feature{grid-column:1/-1;display:grid;grid-template-columns:1.25fr .75fr;gap:30px;align-items:center;padding:34px;background:linear-gradient(135deg,rgba(34,211,238,.09),rgba(167,139,250,.12),rgba(244,114,182,.08))}
+@media(max-width:800px){.feature{grid-template-columns:1fr}}
+.pill{display:inline-block;background:rgba(52,211,153,.14);color:var(--ok);border-radius:20px;padding:3px 14px;font-size:.78rem;font-weight:700;margin-bottom:10px}
+.feature h3{font-size:1.7rem}
+.feat{list-style:none;margin:14px 0 0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:4px 14px}
+.feat li{font-size:.92rem;padding-left:22px;position:relative}
+.feat li:before{content:"\2713";position:absolute;left:0;color:var(--ok);font-weight:700}
+#fc-play{display:none}
+.ptitle{display:flex;align-items:center;gap:16px;margin-bottom:10px}
+.ptitle h3{margin:0}
+.plogo{width:68px;height:68px;border-radius:16px;object-fit:cover;box-shadow:0 8px 30px rgba(129,140,248,.4);flex:none}
+.phone .logo-s{width:34px;height:34px;border-radius:9px;vertical-align:middle;margin-right:8px}
+.pg{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:10px;margin-top:16px}
+.pg div{background:rgba(255,255,255,.05);border:1px solid var(--line);border-radius:12px;padding:12px 14px;transition:.2s}
+.pg div:hover{border-color:var(--c2);transform:translateY(-2px)}
+.pg b{display:block;font-size:.95rem;margin-bottom:2px}
+.pg span{color:var(--muted);font-size:.85rem;line-height:1.4;display:block}
+/* phone */
+.phone{width:210px;margin:0 auto;border-radius:34px;padding:10px;background:#0b1224;border:2px solid #2a3552;box-shadow:0 30px 70px rgba(0,0,0,.55),0 0 50px rgba(34,211,238,.2);animation:bob 6s ease-in-out infinite}
+@keyframes bob{50%{transform:translateY(-12px) rotate(1.5deg)}}
+.screen{border-radius:26px;background:linear-gradient(180deg,#0f1b36,#121233);padding:16px 14px 18px;min-height:370px}
+.notch{width:70px;height:6px;border-radius:6px;background:#1d2845;margin:0 auto 14px}
+.screen h4{margin:0;font-size:.95rem}.screen small{color:var(--muted);font-size:.7rem}
+.qr{width:96px;height:96px;margin:14px auto;border-radius:12px;background:
+ conic-gradient(from 90deg at 3px 3px,#0000 90deg,#fff 0) 0 0/12px 12px,#0f1b36;border:6px solid #fff;box-shadow:0 0 24px rgba(34,211,238,.45)}
+.row{display:flex;justify-content:space-between;align-items:center;background:rgba(255,255,255,.06);border-radius:10px;padding:8px 10px;margin-top:8px;font-size:.72rem}
+.row b{color:var(--ok)}
+/* timeline */
+.timeline{position:relative;padding-left:30px}
+.timeline:before{content:"";position:absolute;left:7px;top:6px;bottom:6px;width:2px;background:linear-gradient(var(--c1),var(--c2),var(--c3))}
+.job{position:relative;padding:22px 24px;margin-bottom:18px}
+.job:before{content:"";position:absolute;left:-30px;top:28px;width:16px;height:16px;border-radius:50%;background:var(--bg);border:3px solid var(--c1);box-shadow:0 0 14px var(--c1)}
+.job h3{margin:0;font-size:1.1rem}
+.job .org{color:var(--c1)}
+.meta{color:var(--muted);font-size:.85rem;font-family:var(--mono);margin:3px 0 10px}
+.job ul{margin:0;padding-left:20px;color:#cbd6ee;font-size:.94rem}
+.job li{margin-bottom:3px}
+/* contact */
+.contact{text-align:center;padding:60px 24px;background:linear-gradient(135deg,rgba(34,211,238,.1),rgba(167,139,250,.14))}
+.contact h2{font-size:clamp(2rem,5vw,3rem)}
+.contact p{color:var(--muted);max-width:520px;margin:0 auto 6px}
+footer{text-align:center;color:var(--muted);padding:30px 0 50px;font-size:.85rem;font-family:var(--mono)}
+/* reveal */
+.rv{opacity:0;transform:translateY(28px);transition:opacity .7s,transform .7s}
+.rv.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<div class="aurora"><i></i><i></i><i></i></div><div class="grid-bg"></div><div id="glow"></div>
+
+<nav>
+  <a href="#top" class="on">Home</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#contact">Contact</a>
+</nav>
+
+<header id="top"><div class="wrap hero">
+  <div>
+    <span class="chip"><span class="dot"></span> Open to remote &amp; hybrid roles</span>
+    <h1>Hi, I'm <span class="grad">Kaushal Singh Chauhan</span></h1>
+    <div class="typed" id="typed"></div>
+    <p class="lead">I build secure, scalable web and mobile systems with Laravel, Node.js, Angular, Vue.js and Flutter. 500+ REST APIs delivered, an access-control system used by 65 divisions at Rajya Sabha, and two of my own SaaS products live: FitCloud (gym management) and ParentGuard (child safety).</p>
+    <div class="btns">
+      <a class="btn primary" href="Kaushal_Singh_Chauhan_CV.pdf">Download CV</a>
+      <a class="btn" href="#projects">See my work</a>
+      <a class="btn" href="https://www.linkedin.com/in/kaushal-singh-chauhan-412a7414b">LinkedIn</a>
+      <a class="btn" href="mailto:Kaushalchauhan9411@gmail.com">Email me</a>
+    </div>
+  </div>
+  <div class="term">
+    <div class="bar"><b style="background:#ff5f57"></b><b style="background:#febc2e"></b><b style="background:#28c840"></b><span>kaushal.ts</span></div>
+<pre><span class="k">const</span> <span class="f">developer</span> = {
+  name:     <span class="s">"Kaushal Singh Chauhan"</span>,
+  role:     <span class="s">"Backend &amp; Full-Stack"</span>,
+  years:    <span class="n">7</span>,
+  location: <span class="s">"Noida / Delhi NCR"</span>,
+  backend:  [<span class="s">"Laravel"</span>, <span class="s">"Node.js"</span>, <span class="s">"Nest.js"</span>],
+  frontend: [<span class="s">"Angular"</span>, <span class="s">"Vue"</span>, <span class="s">"Next.js"</span>],
+  mobile:   <span class="s">"Flutter"</span>,
+  cloud:    [<span class="s">"AWS"</span>, <span class="s">"GitHub Actions"</span>],
+  ai:       [<span class="s">"Sarvam AI"</span>, <span class="s">"Speech-to-Text"</span>],
+  products: [<span class="s">"FitCloud"</span>, <span class="s">"ParentGuard"</span>],
+  <span class="f">hireMe</span>() { <span class="k">return</span> <span class="n">true</span>; }
+};</pre>
+  </div>
+</div></header>
+
+<div class="wrap">
+  <div class="stats">
+    <div class="glass stat rv"><div class="num grad" data-to="7" data-suffix="+">0</div><div class="lbl">Years of experience</div></div>
+    <div class="glass stat rv"><div class="num grad" data-to="500" data-suffix="+">0</div><div class="lbl">REST APIs delivered</div></div>
+    <div class="glass stat rv"><div class="num grad" data-to="65" data-suffix="">0</div><div class="lbl">Divisions on my RBAC system</div></div>
+    <div class="glass stat rv"><div class="num grad" data-to="2" data-suffix="">0</div><div class="lbl">Own SaaS products, live</div></div>
+  </div>
+</div>
+
+<section id="skills"><div class="wrap">
+  <div class="eyebrow rv">// toolbox</div>
+  <h2 class="rv">Skills</h2><p class="sub rv">What I use to ship products.</p>
+  <div class="skills">
+    <div class="glass skill rv"><h3>Backend</h3>
+      <span class="tag">PHP</span><span class="tag">Laravel</span><span class="tag">Node.js</span><span class="tag">Nest.js</span><span class="tag">REST APIs</span><span class="tag">RBAC</span><span class="tag">Auth</span></div>
+    <div class="glass skill rv"><h3>Frontend &amp; Mobile</h3>
+      <span class="tag">Angular</span><span class="tag">Angular Material</span><span class="tag">Next.js</span><span class="tag">Vue.js</span><span class="tag">JavaScript</span><span class="tag">Flutter</span></div>
+    <div class="glass skill rv"><h3>AI &amp; Integrations</h3>
+      <span class="tag">Sarvam AI</span><span class="tag">Translation</span><span class="tag">Transliteration</span><span class="tag">Speech-to-Text</span><span class="tag">Payments</span><span class="tag">Claude-assisted dev</span></div>
+    <div class="glass skill rv"><h3>Database &amp; DevOps</h3>
+      <span class="tag">MySQL</span><span class="tag">PostgreSQL</span><span class="tag">AWS</span><span class="tag">Git</span><span class="tag">GitHub Actions</span><span class="tag">CI/CD</span><span class="tag">Server management</span></div>
+  </div>
+</div></section>
+
+<section id="projects"><div class="wrap">
+  <div class="eyebrow rv">// selected work</div>
+  <h2 class="rv">Projects</h2><p class="sub rv">Products I own and systems I built for clients.</p>
+  <div class="projects">
+    <div class="glass card feature rv">
+      <div>
+        <span class="pill">My own product &middot; Live</span>
+        <div class="ptitle"><img class="plogo" src="img/fitcloud.png" alt="FitCloud logo"><h3 class="grad">FitCloud &ndash; Gym Management SaaS</h3></div>
+        <p>A complete software-as-a-service for gyms and fitness studios. Owners run members, billing and attendance from one dashboard, and members use a mobile app published on Google Play.</p>
+        <ul class="feat">
+          <li>Member management</li><li>Invoicing &amp; billing</li>
+          <li>Income &amp; expenses</li><li>Online payments</li>
+          <li>QR attendance</li><li>Auto renewal alerts</li>
+        </ul>
+        <div class="btns">
+          <a class="btn primary" href="https://fitcloud.appkraft.info/" target="_blank" rel="noopener">Open web app</a>
+          <span id="fc-play"><a class="btn" id="fc-play-link" href="#" target="_blank" rel="noopener">Get it on Google Play</a></span>
+        </div>
+      </div>
+      <div class="phone"><div class="screen">
+        <div class="notch"></div>
+        <h4>FitCloud</h4><small>Scan to check in</small>
+        <div class="qr"></div>
+        <div class="row"><span>Membership</span><b>Active</b></div>
+        <div class="row"><span>Renewal</span><b>in 12 days</b></div>
+        <div class="row"><span>Payment</span><b>Paid</b></div>
+      </div></div>
+    </div>
+    <div class="glass card feature wide rv" style="grid-template-columns:1fr">
+      <div>
+        <span class="pill">My own product &middot; Live</span>
+        <div class="ptitle"><img class="plogo" src="img/parentguard.png" alt="ParentGuard logo"><h3 class="grad">ParentGuard &ndash; Child Safety &amp; Parental Control</h3></div>
+        <p>A parental-control platform that helps parents keep children safe on their devices. One dashboard shows location, activity and app usage, with instant alerts and controls, across multiple children and devices.</p>
+        <div><span class="tag">Node.js</span><span class="tag">Next.js</span><span class="tag">PostgreSQL</span></div>
+        <div class="pg">
+          <div><b>&#128205; Live GPS Tracking</b><span>Real-time location updates every 30 seconds with the precise address.</span></div>
+          <div><b>&#128222; Call Log Monitoring</b><span>Incoming, outgoing and missed calls with duration.</span></div>
+          <div><b>&#128172; SMS Monitoring</b><span>Sent and received messages, to keep your child safe.</span></div>
+          <div><b>&#128444; Gallery Access</b><span>Remotely view photos and videos on the device.</span></div>
+          <div><b>&#127760; Browsing History</b><span>Every website visited across all browsers.</span></div>
+          <div><b>&#128276; App Notifications</b><span>Alerts captured from all apps, including social media.</span></div>
+          <div><b>&#128202; App Usage Analytics</b><span>Detailed daily screen-time reports per app.</span></div>
+          <div><b>&#128683; App Blocking</b><span>Block distracting or harmful apps instantly.</span></div>
+          <div><b>&#128247; Remote Camera</b><span>Capture photos from the front or back camera.</span></div>
+          <div><b>&#128738; Geo Fencing</b><span>Instant alerts when your child enters or leaves safe zones.</span></div>
+          <div><b>&#128231; Contact Management</b><span>Full address book, with unknown contacts flagged.</span></div>
+          <div><b>&#128106; Multi-Device Support</b><span>Monitor several children from a single dashboard.</span></div>
+        </div>
+        <div class="btns"><a class="btn primary" href="https://parentguard.appkraft.info/" target="_blank" rel="noopener">Open web app</a></div>
+      </div>
+    </div>
+    <div class="glass card rv"><span class="num">01</span><h3>Budget &amp; No-Dues Modules</h3>
+      <p>Backend logic for complex budgeting workflows and the No-Dues module for the Rajya Sabha Secretariat.</p>
+      <span class="tag">Laravel</span><span class="tag">MySQL</span><span class="tag">Vue.js</span></div>
+    <div class="glass card rv"><span class="num">02</span><h3>QR-Based Attendance</h3>
+      <p>QR attendance with tracking APIs and advanced business rules, used across Rajya Sabha applications.</p>
+      <span class="tag">Laravel</span><span class="tag">REST APIs</span><span class="tag">QR</span></div>
+    <div class="glass card rv"><span class="num">03</span><h3>AI Translation &amp; Speech-to-Text</h3>
+      <p>Multilingual translation and transliteration with the Sarvam AI API, plus backend speech-to-text.</p>
+      <span class="tag">Sarvam AI</span><span class="tag">Speech-to-Text</span></div>
+    <div class="glass card rv"><span class="num">04</span><h3>Flutter Mobile App</h3>
+      <p>A mobile app wired to the backend APIs, built fast with AI-assisted development.</p>
+      <span class="tag">Flutter</span><span class="tag">REST APIs</span></div>
+    <div class="glass card rv"><span class="num">05</span><h3>Global RBAC System</h3>
+      <p>Role-based access control that simplifies permissions and tightens security for 65 divisions.</p>
+      <span class="tag">Laravel</span><span class="tag">RBAC</span><span class="tag">Security</span></div>
+    <div class="glass card rv"><span class="num">06</span><h3>CRM &amp; Cab Booking</h3>
+      <p>A cloud CRM for end-to-end lead management and an online cab-booking platform at Travoozy.</p>
+      <span class="tag">Laravel</span><span class="tag">Angular</span><span class="tag">MySQL</span></div>
+    <div class="glass card rv"><span class="num">07</span><h3>CI/CD &amp; Servers</h3>
+      <p>Git and GitHub Actions pipelines on AWS that automate build, test and deployment.</p>
+      <span class="tag">AWS</span><span class="tag">GitHub Actions</span></div>
+  </div>
+</div></section>
+
+<section id="experience"><div class="wrap">
+  <div class="eyebrow rv">// career</div>
+  <h2 class="rv">Experience</h2><p class="sub rv">Where I have worked.</p>
+  <div class="timeline">
+    <div class="glass job rv">
+      <h3>Back End Developer &middot; <span class="org">Rajya Sabha Secretariat (via Aurionpro)</span></h3>
+      <div class="meta">New Delhi &middot; Feb 2025 &ndash; Present</div>
+      <ul>
+        <li>Built and maintained 500+ optimized REST APIs across multiple applications.</li>
+        <li>Designed a global RBAC system used by 65 divisions.</li>
+        <li>Integrated Sarvam AI translation and transliteration; worked on speech-to-text.</li>
+        <li>Built the Budget module backend, QR attendance and the No-Dues module.</li>
+        <li>Built a Flutter app on the backend APIs; managed servers and CI/CD with GitHub Actions on AWS.</li>
+      </ul>
+    </div>
+    <div class="glass job rv">
+      <h3>Sr. Full Stack Developer &middot; <span class="org">Travoozy</span></h3>
+      <div class="meta">Shimla &middot; Feb 2023 &ndash; Feb 2025</div>
+      <ul>
+        <li>Built a cloud-based CRM with Laravel and Angular to manage leads end to end.</li>
+        <li>Engineered an online cab-booking platform tailored to itineraries.</li>
+        <li>Delivered features from database design and APIs to responsive Angular interfaces.</li>
+      </ul>
+    </div>
+    <div class="glass job rv">
+      <h3>Full Stack Developer &middot; <span class="org">Webnyxa Technologies Pvt. Ltd.</span></h3>
+      <div class="meta">Noida &middot; Sep 2019 &ndash; Feb 2023</div>
+      <ul>
+        <li>Developed web applications with Laravel, Angular and Vue.js.</li>
+        <li>Customized WordPress sites and optimized AWS deployments and database performance.</li>
+      </ul>
+    </div>
+    <div class="glass job rv">
+      <h3>Software Development Intern &middot; <span class="org">Broad Info Corporation</span></h3>
+      <div class="meta">Noida &middot; Jan 2019 &ndash; Aug 2019</div>
+      <ul><li>Designed, developed and tested PHP web applications in an agile team.</li></ul>
+    </div>
+  </div>
+  <p class="sub rv" style="margin-top:26px"><b style="color:var(--text)">Education:</b> Master of Computer Applications (MCA), R.B.S. Management Technical Campus, Agra &middot; 2016 &ndash; 2019</p>
+</div></section>
+
+<section id="contact"><div class="wrap">
+  <div class="glass contact rv">
+    <div class="eyebrow">// get in touch</div>
+    <h2>Let's build something <span class="grad">great</span></h2>
+    <p>Open to backend and full-stack roles, remote or hybrid, in Noida / Delhi NCR. Notice period: 1 month.</p>
+    <div class="btns" style="justify-content:center">
+      <a class="btn primary" href="mailto:Kaushalchauhan9411@gmail.com">Kaushalchauhan9411@gmail.com</a>
+      <a class="btn" href="https://www.linkedin.com/in/kaushal-singh-chauhan-412a7414b">LinkedIn</a>
+      <a class="btn" href="Kaushal_Singh_Chauhan_CV.pdf">Download CV</a>
+    </div>
+  </div>
+</div></section>
+<footer>&lt;/&gt; designed &amp; built by Kaushal Singh Chauhan</footer>
+
+<script>
+// Paste the FitCloud Google Play link between the quotes. The button appears automatically.
+var FITCLOUD_PLAY_URL = "https://play.google.com/store/apps/details?id=com.fitcloud.gym_saas_mobile";
+if (FITCLOUD_PLAY_URL) {
+  document.getElementById("fc-play-link").href = FITCLOUD_PLAY_URL;
+  document.getElementById("fc-play").style.display = "inline";
+}
+// typing effect
+(function(){
+  var words=["Backend Developer","Full-Stack Developer","Laravel · Node.js · Angular · Vue","Flutter App Builder","FitCloud Creator"];
+  var el=document.getElementById("typed"),w=0,i=0,del=false;
+  function tick(){
+    var t=words[w];
+    el.textContent=t.slice(0,i);
+    if(!del&&i<t.length){i++;setTimeout(tick,70);}
+    else if(!del){del=true;setTimeout(tick,1400);}
+    else if(i>0){i--;setTimeout(tick,35);}
+    else{del=false;w=(w+1)%words.length;setTimeout(tick,300);}
+  }
+  tick();
+})();
+// cursor glow
+var g=document.getElementById("glow");
+addEventListener("mousemove",function(e){g.style.left=e.clientX+"px";g.style.top=e.clientY+"px";});
+// card tilt
+document.querySelectorAll(".card:not(.feature)").forEach(function(c){
+  c.addEventListener("mousemove",function(e){
+    var r=c.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;
+    c.style.transform="perspective(700px) rotateX("+(-y*8)+"deg) rotateY("+(x*8)+"deg) translateY(-4px)";
+  });
+  c.addEventListener("mouseleave",function(){c.style.transform="";});
+});
+// scroll reveal + counters
+var io=new IntersectionObserver(function(es){es.forEach(function(e){
+  if(!e.isIntersecting)return;
+  e.target.classList.add("in");io.unobserve(e.target);
+  var n=e.target.querySelector("[data-to]");
+  if(n){var to=+n.dataset.to,s=n.dataset.suffix||"",st=null;
+    (function step(ts){st=st||ts;var p=Math.min((ts-st)/1200,1);n.textContent=Math.round(to*(1-Math.pow(1-p,3)))+(p<1?"":s);if(p<1)requestAnimationFrame(step);})(performance.now());}
+});},{threshold:.15});
+document.querySelectorAll(".rv").forEach(function(el){io.observe(el);});
+// active nav
+var links=[].slice.call(document.querySelectorAll("nav a"));
+addEventListener("scroll",function(){
+  var cur="#top";
+  document.querySelectorAll("header,section").forEach(function(s){if(scrollY>=s.offsetTop-200)cur="#"+s.id;});
+  links.forEach(function(a){a.classList.toggle("on",a.getAttribute("href")===cur);});
+});
+</script>
+</body>
+</html>
